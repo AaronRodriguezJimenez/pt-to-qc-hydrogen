@@ -1,0 +1,8 @@
+# Tested on Python 3.13 (22 Nov 2026)
+numpy==2.5.5
+scipy==1.18.1
+qiskit==2.6.2
+qiskit-aer==0.18.4
+matplotlib==3.11.2
+pylatexenc==2.11     # circuit drawings in notebook 03
+jupyter              # to open the notebooks
